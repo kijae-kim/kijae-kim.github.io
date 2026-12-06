@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김기재 포트폴리오 · AI 엔지니어</title>
+  <meta name="description" content="김기재 (Kijae Kim) · AI 엔지니어 · Forward Deployed Engineer. AX시대, 말이 통하는 개발자.">
+  <meta property="og:title" content="김기재 포트폴리오 · AI 엔지니어">
+  <meta property="og:description" content="AX시대, 말이 통하는 개발자 · AI 엔지니어 · Forward Deployed Engineer">
+  <meta property="og:type" content="website">
+  <style>
+    :root { --bg:#f8f7f4; --ink:#16181c; --sub:#5b6068; --accent:#2563eb; --line:#e3e0d8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; background:var(--bg); color:var(--ink); }
+    header { max-width:1100px; margin:0 auto; padding:40px 24px 20px; display:flex; flex-wrap:wrap; gap:16px; align-items:flex-end; justify-content:space-between; }
+    h1 { margin:0; font-size:32px; letter-spacing:-0.02em; }
+    h1 small { font-size:16px; color:var(--sub); font-weight:500; margin-left:8px; }
+    .role { margin:6px 0 0; color:var(--accent); font-weight:600; }
+    .tag { margin:4px 0 0; color:var(--sub); }
+    .links { display:flex; flex-wrap:wrap; gap:8px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:8px; border:1px solid var(--line); background:#fff; color:var(--ink); text-decoration:none; font-weight:600; font-size:14px; }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    main { max-width:1100px; margin:0 auto; padding:0 24px 40px; }
+    .viewer { width:100%; aspect-ratio:16/9.6; border:1px solid var(--line); border-radius:12px; background:#fff; overflow:hidden; }
+    .viewer object { width:100%; height:100%; display:block; }
+    .fallback { padding:40px; text-align:center; color:var(--sub); }
+    footer { text-align:center; color:var(--sub); font-size:13px; padding:0 24px 32px; }
+    @media (max-width:640px) { .viewer { aspect-ratio:auto; height:70vh; } h1 { font-size:26px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>김기재<small>Kijae Kim</small></h1>
+      <p class="role">AI 엔지니어 · Forward Deployed Engineer</p>
+      <p class="tag">"AX시대, 말이 통하는 개발자"</p>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="portfolio.pdf" target="_blank" rel="noopener">PDF 새 창으로 보기</a>
+      <a class="btn" href="portfolio.pdf" download="김기재_포트폴리오.pdf">다운로드</a>
+      <a class="btn" href="https://github.com/kijae-kim" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="mailto:99hakssun@gmail.com">Email</a>
+    </div>
+  </header>
+  <main>
+    <div class="viewer">
+      <object data="portfolio.pdf#view=FitH" type="application/pdf" aria-label="김기재 포트폴리오 PDF">
+        <div class="fallback">
+          <p>이 브라우저에서는 PDF 미리보기를 지원하지 않습니다.</p>
+          <a class="btn primary" href="portfolio.pdf" target="_blank" rel="noopener">포트폴리오 PDF 열기</a>
+        </div>
+      </object>
+    </div>
+  </main>
+  <footer>© 2026 Kijae Kim</footer>
+</body>
+</html>
